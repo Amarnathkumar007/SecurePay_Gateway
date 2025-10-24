@@ -222,8 +222,3 @@ The `Banking` service exposes multiple RPCs to handle transaction processing and
 5. The receiver confirms credit via `CreditMoney`.
 6. The client can check their balance via `CheckBalance`.
 7. Registration of banks and clients occurs via `Registration`.
-
-LLM
-
-    -Certificate generator
-    -This report
